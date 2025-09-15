@@ -31,7 +31,11 @@ A **drag-and-drop form builder** built with **React + Tailwind CSS** that allows
 - **Preview Mode**  
   - Toggle between **Edit Mode** and **Preview Mode**  
   - Validations (required fields) respected  
-  - Read-only, no editing in preview  
+  - Read-only, no editing in preview
+
+ **Persist to Local Storage**
+    - Save form schema and field data in the browser’s local storage.
+    - Reload the form structure automatically on page refresh.
 
 ---
 
